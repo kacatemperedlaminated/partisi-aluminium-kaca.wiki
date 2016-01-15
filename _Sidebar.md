@@ -8,4 +8,3 @@ Gee One Decoration :1234:
 * 085811430611
 * 081281140189
 
-Email: info@gee1decoration.com
