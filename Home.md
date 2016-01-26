@@ -2,18 +2,15 @@ Welcome to the partisi-aluminium-kaca wiki!
 
 ***
 
-Partisi berfungsi sebagai pembatas dapat juga disebut sebagai dinding atau penyekat ruangan/kamar.
+Beberapa koleksi produk pintu yang kami kerjakan disesuaikan dengan [tipe-sistem pemasangannya](https://gist.github.com/kacatemperedlaminated/1fa0f712923af3b242ff).
 
-Pembuatan partisi dapat disesuaikan dengan kebutuhan berdasarkan desain maupun [spesifikasi bahan baku](https://github.com/kacatemperedlaminated/daftar-harga-jual-pabrikasi-pemasangan/wiki) yang digunakan.
+![](https://cloud.githubusercontent.com/assets/16506426/12233907/8f2107ac-b89c-11e5-991f-3eda6480bb60.jpg)![](https://cloud.githubusercontent.com/assets/16506426/12233944/9082e052-b89c-11e5-9b18-eebf2be5cd38.JPG)
 
-Guna memenuhi kebutuhan yang dimaksud tersebut diatas produk partisi dibagi [berdasarkan tipe](https://gist.github.com/kacatemperedlaminated/1d1d1f50eff044686d7c) terdiri dari dinding kaca mati, partisi kaca patch fittings, partisi kaca frameless, partisi kaca tempered, partisi kaca laminated, partisi gipsum, partisi kaca kusen aluminium, parisi aluminium spandrel, partisi dinding panel composite, curtain wall, sekat ruangan, partisi setengah badan, pembatas ruangan kantor, dinding kamar, partisi gipsum kusen aluminium dll…
+Selain fungsi/kegunaan pintu aluminium atau pintu kaca, juga perlu diperhatikan penyesuaian standar kualitas pengunaan [bahan baku](https://github.com/kacatemperedlaminated/daftar-harga-jual-pabrikasi-pemasangan/wiki), desain yang tepat, sehingga dapat memenuhi kriteria untuk pencapaian yang maksimal.
 
-Kami telah memaparkan uraian singkat pengertian partisi secara umum agar customer dapat memahami dan menyimpulkan pilihan sesuai dengan kebutuhan yang diinginkan.
+![](https://cloud.githubusercontent.com/assets/16506426/12233940/907f7dfe-b89c-11e5-82d8-f8ecf7443655.jpg)![](https://cloud.githubusercontent.com/assets/16506426/12233905/8f1c58a6-b89c-11e5-8663-2d9d5cf514a5.JPG)
 
-Spesial pembatas ruangan dari kaca, memiliki kelebihan/keunggulan untuk jenis pilihan kebutuhan interior-eksterior, memberikan kesan desain fashion cover decoration modern, elegant, minimalis, standard safety, meredam suara dan trik sinar mata hari, memaksimalkan suhu ruangan ac, serta dapat mengontrol intensitas cahaya dari satu ara.
+Guna memenuhi kebutuhan yang dimaksud tersebut diatas, kami khusus mengerjakan [perakitan + pemasangan pintu](https://gist.github.com/kacatemperedlaminated/1fa0f712923af3b242ff) yang berbahan 
+dasar aluminium-kaca tipe swing door {pintu dorong-tarik}, sliding door {pintu geser}, folding door {pintu lipat} disesuaikan dengan penggunaan sistem aplikasi butt hinge, pivot hinge, floor hinge, patch fittings, track/rail-guide, folding gate, rolling door, untuk pintu kaca, pintu frameless, pintu aluminium, pintu kamar, pintu rumah, pintu sliding, pintu taman, pintu utama, pintu depan, pintu kantor, pintu toko, pintu gerbang, pintu belakang, pintu dapur, pintu apotik, pintu butik, pintu super market, pintu mini market, pintu kios, pintu ruangan serba guna, dll…
 
-Perakitan + pemasangan partisi kaca standar safety, dianjurkan dengan [ketebalan 10mm atau 12mm setelah melelui proses tempered/laminated](https://gist.github.com/kacatemperedlaminated/517299a53f26249b6e27) disesuaikan dengan kebutuhan opening hole, sebaiknya tidak melebihi maksimal size T3000mm x L2000mm.
-
-Penggunaan dinding kaca frameless pada umumnya untuk showroom, restoran, mall, super market, hotel, apartemen, ruang lobi, bank, travel, butik, mini market, apotik, kantor bahkan rumah tinggal, khususnya yang terletak pada bagian depan/pintu gerbang utama, dilengkapi oleh patch fittings accessories hardware yang berfungsi untuk mengatur sistem operasional/pengunaannya, seperti yang terdapat pada [contoh gambar model/desain](https://gist.github.com/kacatemperedlaminated/1fa0f712923af3b242ff) antara lain swing door, sliding door, folding door.
-
-Prioritas partisi dinding kaca juga biasanya kami mengaplikasikan standard safety [menggunakan produk aluminium](https://gist.github.com/kacatemperedlaminated/fec2cdd770e41c006d67) untuk pembuatan kusen aluminium, profile pintu aluminium, profile jendela aluminium sistem swing, geser, lipat, jungkit dan pivot dengan modul yang sederhana maksimal size T 2100mm x L 900mm, menggunakan ketebalan kaca 5mm atau 6mm.
+![](https://cloud.githubusercontent.com/assets/16506426/12233982/caac390e-b89c-11e5-86b3-954ab6b442bb.JPG)![](https://cloud.githubusercontent.com/assets/16506426/12233985/cad14dde-b89c-11e5-8465-f4e636e6f7c9.JPG)
